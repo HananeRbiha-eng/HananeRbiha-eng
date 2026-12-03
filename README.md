@@ -31,6 +31,7 @@ Salut ! Moi, c’est **Hanane** — étudiante à l’INSEA et passionnée par l
 
 - 🎓 data and software engineering 
 - 💻 Développeuse passionnée par la création de projets utiles et l’apprentissage de nouvelles technologies. Je partage ici mes projets et mon parcours.
+- Curieuse et ouverte sur le monde, j’aime voyager, découvrir de nouveaux horizons et jouer au basketball. Empathique et à l’écoute, je comprends facilement les autres et apprécie les échanges sincères. Disciplinée et travailleuse, je m’investis pleinement dans ce que j’entreprends, avec l’envie constante d’apprendre, de progresser et de donner le meilleur de moi-même.
 ## `~/` toolbox
 
 <p align="center">
