@@ -20,3 +20,18 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HananeRbiha-eng&style=for-the-badge&color=2ECC71&label=PROFILE+VIEWS" alt="Visites du profil">
 </p>
+## `~/` whoami
+
+```bash
+$ cat about.txt
+```
+
+Salut ! Moi, c’est **Hanane** — étudiante à l’INSEA et passionnée par la tech.
+
+- 🎓 J’étudie à l’INSEA.
+- 💻 Développeuse passionnée par la création de projets utiles et l’apprentissage de nouvelles technologies. Je partage ici mes projets et mon parcours.
+## `~/` toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,html,css,js,git,github,vscode&perline=7" alt="Outils et technologies">
+</p>
