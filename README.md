@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./avatar-numerique.jpg" width="240" alt="Avatar numérique de Hanane">
+  <img src="./avatar-numerique.png" width="240" alt="Avatar numérique de Hanane">
 </p>
 
 <p align="center">
