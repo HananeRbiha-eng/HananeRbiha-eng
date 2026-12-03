@@ -29,7 +29,7 @@ $ cat about.txt
 
 Salut ! Moi, c’est **Hanane** — étudiante à l’INSEA et passionnée par la tech.
 
-- 🎓 J’étudie à l’INSEA.
+- 🎓 data and software engineering 
 - 💻 Développeuse passionnée par la création de projets utiles et l’apprentissage de nouvelles technologies. Je partage ici mes projets et mon parcours.
 ## `~/` toolbox
 
